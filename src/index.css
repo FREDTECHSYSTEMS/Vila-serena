@@ -86,9 +86,21 @@ select {
 
 .brand {
   display: flex;
-  flex-direction: column;
-  line-height: 1.05;
+  align-items: center;
+  line-height: 1;
   z-index: 102;
+}
+
+.brand__logo {
+  height: 58px;
+  width: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 0.3s var(--ease);
+}
+
+.brand:hover .brand__logo {
+  transform: scale(1.03);
 }
 
 .brand__title {
@@ -974,9 +986,20 @@ select {
   gap: 1.5rem;
 }
 
-.footer__brand .brand__title {
-  color: var(--ink-light);
-  font-size: 1.5rem;
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.footer__logo {
+  height: 68px;
+  width: auto;
+  object-fit: contain;
+  background-color: var(--bg-linen);
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
 }
 
 .footer__brand .brand__sub {

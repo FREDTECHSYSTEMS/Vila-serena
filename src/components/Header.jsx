@@ -23,8 +23,11 @@ export default function Header() {
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}`} id="siteHeader">
       <a href="#inicio" className="brand" aria-label="Pousada Vila Serena - Início">
-        <span className="brand__title">Vila Serena</span>
-        <span className="brand__sub">Pousada Boutique</span>
+        <img
+          src="/images/logo-vila-serena.png"
+          alt="Pousada Vila Serena — Tradição, Conforto e Hospitalidade"
+          className="brand__logo"
+        />
       </a>
 
       <nav

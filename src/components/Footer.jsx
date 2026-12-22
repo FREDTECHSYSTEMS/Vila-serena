@@ -2,7 +2,11 @@ export default function Footer({ onReplayIntro }) {
   return (
     <footer className="site-footer">
       <div className="footer__brand">
-        <span className="brand__title">Vila Serena</span>
+        <img
+          src="/images/logo-vila-serena.png"
+          alt="Pousada Vila Serena — Tradição, Conforto e Hospitalidade"
+          className="footer__logo"
+        />
         <span className="brand__sub">Costa Verde · Paraty, RJ</span>
       </div>
       <div className="footer__links">
